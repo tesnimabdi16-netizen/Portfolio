@@ -6,7 +6,7 @@ A responsive, multi-page portfolio for Tesnim Abdi, a Software Engineering stude
 
 **[View the portfolio](https://tesnimabdi16-netizen.github.io/Portfolio/)**
 
-The site is published to GitHub Pages from this folder using the workflow in `.github/workflows/deploy-portfolio.yml`. If Pages has not been enabled for this repository yet, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**.
+The site is published to GitHub Pages from this folder using the workflow in `.github/workflows/deploy-portfolio.yml`. For the first deployment, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. Then open **Actions → Deploy portfolio to GitHub Pages** and choose **Run workflow**.
 
 ## Pages
 
