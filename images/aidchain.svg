@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="AidChain Humanitarian Donation Transparency Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" rx="16"/>
+  <circle cx="680" cy="90" r="140" fill="#14b8a6" opacity="0.08"/>
+  <circle cx="120" cy="430" r="120" fill="#f59e0b" opacity="0.07"/>
+
+  <!-- Header bar -->
+  <rect x="48" y="42" width="704" height="56" rx="12" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="78" cy="70" r="8" fill="#14b8a6"/>
+  <text x="100" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">AidChain</text>
+  <rect x="570" y="56" width="156" height="28" rx="14" fill="#14b8a6" fill-opacity="0.22" stroke="#14b8a6" stroke-opacity="0.5"/>
+  <text x="648" y="75" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5eead4" text-anchor="middle">GDG 2nd Place</text>
+
+  <!-- Flow Nodes -->
+  <rect x="56" y="150" width="190" height="140" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="151" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#5eead4" text-anchor="middle">01. DONOR</text>
+  <text x="151" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Verified Pledge</text>
+  <text x="151" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Transparent allocation</text>
+
+  <line x1="252" y1="220" x2="298" y2="220" stroke="url(#accent)" stroke-width="3" stroke-dasharray="6 4"/>
+  <polygon points="298,214 310,220 298,226" fill="#f59e0b"/>
+
+  <rect x="310" y="150" width="190" height="140" rx="14" fill="#ffffff" fill-opacity="0.1" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="405" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#fcd34d" text-anchor="middle">02. LEDGER</text>
+  <text x="405" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Audit Trail</text>
+  <text x="405" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Real-time fund tracking</text>
+
+  <line x1="506" y1="220" x2="552" y2="220" stroke="url(#accent)" stroke-width="3" stroke-dasharray="6 4"/>
+  <polygon points="552,214 564,220 552,226" fill="#14b8a6"/>
+
+  <rect x="564" y="150" width="180" height="140" rx="14" fill="#ffffff" fill-opacity="0.08" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="654" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#5eead4" text-anchor="middle">03. IMPACT</text>
+  <text x="654" y="222" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Aid Delivered</text>
+  <text x="654" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Confirmed receipt</text>
+
+  <!-- Bottom Metrics Strip -->
+  <rect x="56" y="336" width="688" height="106" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="96" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">TRACEABILITY</text>
+  <text x="96" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#5eead4">100% Tracked</text>
+
+  <text x="336" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">ACCOUNTABILITY</text>
+  <text x="336" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#fcd34d">Open Reporting</text>
+
+  <text x="566" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">CATEGORY</text>
+  <text x="566" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Social Impact</text>
+</svg>

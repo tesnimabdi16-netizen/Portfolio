@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Food Wastage Management System C++ Application Preview">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" rx="16"/>
+  <rect x="52" y="48" width="696" height="404" rx="14" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Window controls -->
+  <circle cx="84" cy="76" r="7" fill="#ef4444"/>
+  <circle cx="108" cy="76" r="7" fill="#f59e0b"/>
+  <circle cx="132" cy="76" r="7" fill="#10b981"/>
+  <text x="400" y="81" font-family="Consolas, monospace" font-size="13" fill="#94a3b8" text-anchor="middle">food_wastage_manager.cpp — C++ Console System</text>
+  <line x1="52" y1="102" x2="748" y2="102" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Console lines -->
+  <text x="84" y="142" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#10b981">=== FOOD WASTAGE MANAGEMENT SYSTEM ===</text>
+  <text x="84" y="176" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">[1] Record Surplus Food Inventory</text>
+  <text x="84" y="204" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">[2] Track Expiry &amp; Priority Distribution</text>
+  <text x="84" y="232" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">[3] Generate Waste Reduction Report</text>
+  <text x="84" y="260" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">[4] Allocate Resources to Shelters</text>
+
+  <!-- Summary cards -->
+  <rect x="84" y="294" width="196" height="122" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="104" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#6ee7b7">LANGUAGE</text>
+  <text x="104" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">C++</text>
+  <text x="104" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Structured data &amp; files</text>
+
+  <rect x="302" y="294" width="196" height="122" rx="10" fill="#0ea5e9" fill-opacity="0.12" stroke="#0ea5e9" stroke-opacity="0.4"/>
+  <text x="322" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">CORE FOCUS</text>
+  <text x="322" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Zero Waste</text>
+  <text x="322" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Smart resource routing</text>
+
+  <rect x="520" y="294" width="196" height="122" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <text x="540" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#fcd34d">ARCHITECTURE</text>
+  <text x="540" y="368" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Modular</text>
+  <text x="540" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#cbd5e1">Records, reports &amp; CLI</text>
+</svg>

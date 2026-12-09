@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Logistics and Delivery Tracking Management System ER Diagram">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)" rx="16"/>
+
+  <!-- Title badge -->
+  <rect x="44" y="34" width="712" height="48" rx="10" fill="#0f172a"/>
+  <text x="68" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Logistics &amp; Delivery Tracking — Relational Schema (10 Tables)</text>
+  <text x="732" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#2dd4bf" text-anchor="end">MySQL · Team of 6</text>
+
+  <!-- Connector lines -->
+  <line x1="250" y1="185" x2="310" y2="185" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="490" y1="185" x2="550" y2="185" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="400" y1="265" x2="400" y2="315" stroke="#d95d39" stroke-width="2.5"/>
+  <line x1="250" y1="385" x2="310" y2="385" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="490" y1="385" x2="550" y2="385" stroke="#0f766e" stroke-width="2.5"/>
+
+  <!-- Table 1: CUSTOMERS -->
+  <rect x="60" y="115" width="190" height="145" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="60" y="115" width="190" height="36" rx="10" fill="#0f766e"/>
+  <text x="155" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">CUSTOMERS</text>
+  <text x="78" y="176" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK customer_id</text>
+  <text x="78" y="200" font-family="Consolas, monospace" font-size="12" fill="#475569">full_name</text>
+  <text x="78" y="224" font-family="Consolas, monospace" font-size="12" fill="#475569">phone / address</text>
+
+  <!-- Table 2: SHIPMENTS -->
+  <rect x="310" y="115" width="180" height="150" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="310" y="115" width="180" height="36" rx="10" fill="#0f172a"/>
+  <text x="400" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">SHIPMENTS</text>
+  <text x="328" y="176" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK shipment_id</text>
+  <text x="328" y="200" font-family="Consolas, monospace" font-size="12" fill="#d95d39">FK customer_id</text>
+  <text x="328" y="224" font-family="Consolas, monospace" font-size="12" fill="#475569">tracking_code</text>
+  <text x="328" y="246" font-family="Consolas, monospace" font-size="12" fill="#475569">status / eta</text>
+
+  <!-- Table 3: DRIVERS -->
+  <rect x="550" y="115" width="190" height="145" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="550" y="115" width="190" height="36" rx="10" fill="#0f766e"/>
+  <text x="645" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">DRIVERS &amp; FLEET</text>
+  <text x="568" y="176" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK driver_id</text>
+  <text x="568" y="200" font-family="Consolas, monospace" font-size="12" fill="#475569">FK vehicle_id</text>
+  <text x="568" y="224" font-family="Consolas, monospace" font-size="12" fill="#475569">license_status</text>
+
+  <!-- Table 4: WAREHOUSES -->
+  <rect x="60" y="315" width="190" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="60" y="315" width="190" height="36" rx="10" fill="#334155"/>
+  <text x="155" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">WAREHOUSES</text>
+  <text x="78" y="376" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK warehouse_id</text>
+  <text x="78" y="400" font-family="Consolas, monospace" font-size="12" fill="#475569">hub_location</text>
+  <text x="78" y="424" font-family="Consolas, monospace" font-size="12" fill="#475569">capacity</text>
+
+  <!-- Table 5: TRACKING_LOGS -->
+  <rect x="310" y="315" width="180" height="140" rx="10" fill="#ffffff" stroke="#d95d39" stroke-width="2"/>
+  <rect x="310" y="315" width="180" height="36" rx="10" fill="#d95d39"/>
+  <text x="400" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">TRACKING_LOGS</text>
+  <text x="328" y="376" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK log_id</text>
+  <text x="328" y="400" font-family="Consolas, monospace" font-size="12" fill="#d95d39">FK shipment_id</text>
+  <text x="328" y="424" font-family="Consolas, monospace" font-size="12" fill="#475569">checkpoint_time</text>
+
+  <!-- Table 6: PAYMENTS -->
+  <rect x="550" y="315" width="190" height="140" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="550" y="315" width="190" height="36" rx="10" fill="#334155"/>
+  <text x="645" y="338" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">INVOICES &amp; ROUTES</text>
+  <text x="568" y="376" font-family="Consolas, monospace" font-size="12" fill="#0f172a">PK invoice_id</text>
+  <text x="568" y="400" font-family="Consolas, monospace" font-size="12" fill="#475569">FK route_id</text>
+  <text x="568" y="424" font-family="Consolas, monospace" font-size="12" fill="#475569">payment_status</text>
+</svg>

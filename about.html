@@ -1,85 +1,160 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Tesnim Abdi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>About Me</h1>
+<header id="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="Tesnim Abdi Home">
+            <span class="brand-mark">TA</span>
+            <span class="brand-text">Tesnim Abdi</span>
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="project.html">Projects &amp; Achievements</a> |
-        <a href="media.html">Media &amp; Interests</a> |
-        <a href="contactme.html">Contact Me</a>
-    </nav>
+        <nav class="site-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About Me</a></li>
+                <li><a href="Skills.html">Skills &amp; Education</a></li>
+                <li><a href="project.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html">Media &amp; Interests</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<hr>
-
-<main>
-    <section>
-        <h2>Who Am I?</h2>
-
-        <p>
-            My name is Tesnim Abdi, and I am a Software Engineering
-            student at Addis Ababa Science and Technology University.
-        </p>
-
-        <p>
-            I am passionate about technology, continuous learning,
-            problem-solving, and creating useful software applications.
-            I enjoy exploring how software can address real-world problems.
+<main id="main-content">
+    <section class="page-intro">
+        <span class="eyebrow">Biography</span>
+        <h1>About Me</h1>
+        <p class="lead">
+            Software Engineering student at Addis Ababa Science and Technology University,
+            passionate about turning curiosity into purposeful software.
         </p>
     </section>
 
-    <section>
-        <h2>My Journey</h2>
+    <section id="who-am-i" class="two-col-section">
+        <div class="col-label">
+            <span class="eyebrow">Who I Am</span>
+            <h2>Every idea starts with curiosity.</h2>
+        </div>
 
-        <p>
-            My journey in Software Engineering has helped me develop
-            programming, database design, teamwork, and analytical skills.
-            Through coursework and group projects, I continue to strengthen
-            my understanding of software development.
-        </p>
+        <div class="col-body">
+            <p>
+                My name is Tesnim Abdi, and I am a Software Engineering
+                student at Addis Ababa Science and Technology University.
+            </p>
 
-        <p>
-            I also participate in technology-related activities and
-            collaborative projects that help me learn beyond the classroom.
-        </p>
+            <p>
+                I am passionate about technology, continuous learning,
+                problem-solving, and creating useful software applications.
+                I enjoy exploring how software can address real-world problems.
+            </p>
+        </div>
     </section>
 
-    <section>
-        <h2>My Goals</h2>
+    <section id="journey" class="two-col-section">
+        <div class="col-label">
+            <span class="eyebrow">My Journey</span>
+            <h2>Learning by building together.</h2>
+        </div>
 
-        <ul>
-            <li>Become a skilled and responsible software engineer.</li>
-            <li>Build useful and user-friendly web applications.</li>
-            <li>Develop my knowledge of AI and machine learning.</li>
-            <li>Improve my problem-solving and coding skills.</li>
-            <li>Collaborate with other developers on meaningful projects.</li>
-            <li>Continue learning and contributing to the technology community.</li>
-        </ul>
+        <div class="col-body">
+            <p>
+                My journey in Software Engineering has helped me develop
+                programming, database design, teamwork, and analytical skills.
+                Through coursework and group projects, I continue to strengthen
+                my understanding of software development.
+            </p>
+
+            <p>
+                I also participate in technology-related activities and
+                collaborative projects that help me learn beyond the classroom.
+            </p>
+
+            <div class="timeline-list">
+                <div class="timeline-item">
+                    <span class="timeline-period">Present &middot; Third Year</span>
+                    <h3>B.Sc. in Software Engineering</h3>
+                    <p>Addis Ababa Science and Technology University (AASTU) &mdash; Focusing on databases, web engineering, algorithms, and team software projects.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-period">Foundation</span>
+                    <h3>Secondary Education &amp; Early Exploration</h3>
+                    <p>Built core analytical thinking, mathematics, and an early curiosity for how digital tools work.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section>
-        <h2>What Makes Me Interested in Technology?</h2>
+    <section id="values" class="card-section">
+        <div class="section-header">
+            <span class="eyebrow">Personal Principles</span>
+            <h2>Values That Guide Me</h2>
+        </div>
 
-        <p>
-            I enjoy turning ideas into practical solutions, understanding
-            how systems work, and learning technologies that can make
-            people's lives easier.
-        </p>
+        <div class="grid-2">
+            <article class="value-card">
+                <span class="card-index">01</span>
+                <h3>Integrity</h3>
+                <p>Writing honest, reliable work and staying accountable to teammates and users.</p>
+            </article>
+            <article class="value-card">
+                <span class="card-index">02</span>
+                <h3>Continuous Learning</h3>
+                <p>Remaining curious, embracing challenges, and improving a little every single day.</p>
+            </article>
+            <article class="value-card">
+                <span class="card-index">03</span>
+                <h3>Collaboration</h3>
+                <p>Listening closely, coordinating effectively, and growing stronger through teamwork.</p>
+            </article>
+            <article class="value-card">
+                <span class="card-index">04</span>
+                <h3>Purposeful Impact</h3>
+                <p>Designing solutions that genuinely make everyday tasks clearer, fairer, and easier.</p>
+            </article>
+        </div>
+    </section>
 
-         <h2>My Interests</h2>
+    <section id="goals" class="two-col-section">
+        <div class="col-label">
+            <span class="eyebrow">Future Ambitions</span>
+            <h2>My Goals</h2>
+        </div>
 
-            <ul>
+        <div class="col-body">
+            <ul class="styled-list">
+                <li>Become a skilled and responsible software engineer.</li>
+                <li>Build useful and user-friendly web applications.</li>
+                <li>Develop my knowledge of AI and machine learning.</li>
+                <li>Improve my problem-solving and coding skills.</li>
+                <li>Collaborate with other developers on meaningful projects.</li>
+                <li>Continue learning and contributing to the technology community.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="interests" class="two-col-section">
+        <div class="col-label">
+            <span class="eyebrow">Curiosity &amp; Craft</span>
+            <h2>What Makes Me Interested in Technology?</h2>
+        </div>
+
+        <div class="col-body">
+            <p>
+                I enjoy turning ideas into practical solutions, understanding
+                how systems work, and learning technologies that can make
+                people's lives easier.
+            </p>
+
+            <h3>My Interests</h3>
+            <ul class="tag-list">
                 <li>Full-Stack Web Development</li>
                 <li>Artificial Intelligence and Machine Learning</li>
                 <li>Cybersecurity</li>
@@ -87,22 +162,25 @@
                 <li>Problem Solving and Competitive Programming</li>
                 <li>Collaborative Software Development</li>
             </ul>
-        </section>
+        </div>
+    </section>
 
-        <hr>
-
-        <section>
+    <section id="experience" class="card-section">
+        <div class="section-header">
+            <span class="eyebrow">Milestones</span>
             <h2>Achievements and Experience</h2>
+        </div>
 
-            <article>
-                <h3>GDG Hackathon - Second Place</h3>
+        <div class="grid-3">
+            <article class="info-card">
+                <h3>GDG Hackathon &mdash; Second Place</h3>
                 <p>
                     Collaborated on AidChain, a project focused on
                     improving transparency in humanitarian donations.
                 </p>
             </article>
 
-            <article>
+            <article class="info-card">
                 <h3>Database Design Project</h3>
                 <p>
                     Led a team working on a Logistics and Delivery
@@ -111,7 +189,7 @@
                 </p>
             </article>
 
-            <article>
+            <article class="info-card">
                 <h3>Continuous Learning</h3>
                 <p>
                     I continue to develop my programming skills through
@@ -119,50 +197,59 @@
                     coding exercises, and exploring emerging technologies.
                 </p>
             </article>
-        </section>
+        </div>
+    </section>
 
-        <hr>
+    <section id="vision" class="card-section dark-banner">
+        <span class="eyebrow">My Vision</span>
+        <h2>Technology for Positive Change</h2>
 
-        <section>
-            <h2>My Vision</h2>
-
+        <blockquote class="featured-quote">
             <p>
-                I believe that technology is a powerful tool for solving
-                problems and creating positive change. I aspire to keep
-                learning, build meaningful projects, contribute to
-                technology communities, and grow into a capable software
-                engineer.
+                "Small steps taken consistently lead to meaningful progress,
+                and technology is most powerful when it solves real problems for real people."
             </p>
-        </section>
+            <cite>&mdash; Tesnim Abdi</cite>
+        </blockquote>
 
-        <hr>
+        <p>
+            I believe that technology is a powerful tool for solving
+            problems and creating positive change. I aspire to keep
+            learning, build meaningful projects, contribute to
+            technology communities, and grow into a capable software
+            engineer.
+        </p>
+    </section>
 
-        <section>
+    <section id="connect" class="cta-banner">
+        <div>
+            <span class="eyebrow">Open to Collaboration</span>
             <h2>Let's Connect!</h2>
-
             <p>
                 I am always interested in learning, collaborating,
                 and connecting with people who share a passion for
                 technology and innovation.
             </p>
+        </div>
 
-            <p>
-                <a href="https://github.com/" target="_blank"
-                   rel="noopener noreferrer">Visit My GitHub</a>
-            </p>
-
-            <p>
-                <a href="contactme.html">Contact Me</a>
-            </p>
+        <div class="cta-actions">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Visit My GitHub
+            </a>
+            <a href="contactme.html" class="btn btn-primary">Contact Me</a>
+        </div>
     </section>
-
-
 </main>
 
-<hr>
-
-<footer>
-    <p>&copy; 2026 Tesnim Abdi.</p>
+<footer id="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contactme.html">Get in touch</a>
+        </p>
+    </div>
 </footer>
 
 </body>

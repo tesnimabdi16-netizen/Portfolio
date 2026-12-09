@@ -1,102 +1,168 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me | Tesnim Abdi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Contact Me</h1>
-    <p>Let's connect, collaborate, and create something meaningful.</p>
+<header id="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="Tesnim Abdi Home">
+            <span class="brand-mark">TA</span>
+            <span class="brand-text">Tesnim Abdi</span>
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="project.html">Projects &amp; Achievements</a> |
-        <a href="media.html">Media &amp; Interests</a> |
-        <a href="contactme.html">Contact Me</a>
-    </nav>
+        <nav class="site-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="Skills.html">Skills &amp; Education</a></li>
+                <li><a href="project.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html">Media &amp; Interests</a></li>
+                <li><a href="contactme.html" aria-current="page">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<hr>
-
-<main>
-    <section>
-        <h2>Get in Touch</h2>
-
-        <p>
-            I welcome opportunities to collaborate on software projects,
-            learn from other developers, and participate in technology
-            initiatives.
-        </p>
-
-        <p>
-            <strong>Email:</strong>
-            <a href="mailto:tesnimabdi16@gmail.com">
-                my email
-            </a>
-        </p>
-
-        <p>
-            <strong>GitHub:</strong>
-            <a href="https://github.com/tesnimabdi16-netzen" target="_blank">
-                My GitHub Profile
-            </a>
-        </p>
-
-        <p>
-            <strong>LinkedIn:</strong>
-            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank">
-                Find me on LinkedIn
-            </a>
+<main id="main-content">
+    <section class="page-intro">
+        <span class="eyebrow">Let's Talk</span>
+        <h1>Contact Me</h1>
+        <p class="lead">
+            Let's connect, collaborate, and create something meaningful.
         </p>
     </section>
 
-    <section>
-        <h2>Send Me a Message</h2>
+    <section id="contact-section" class="contact-layout">
+        <aside id="contact-info" class="contact-sidebar">
+            <span class="eyebrow">Direct Channels</span>
+            <h2>Get in Touch</h2>
+            <p>
+                I welcome opportunities to collaborate on software projects,
+                learn from other developers, and participate in technology
+                initiatives.
+            </p>
 
-        <form action="#" method="post">
-            <fieldset>
-                <legend>Your Message</legend>
+            <ul class="contact-details">
+                <li>
+                    <strong>Email</strong>
+                    <a href="mailto:tesnimabdi16@gmail.com">tesnimabdi16@gmail.com</a>
+                </li>
+                <li>
+                    <strong>GitHub</strong>
+                    <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">
+                        github.com/tesnimabdi16-netzen
+                    </a>
+                </li>
+                <li>
+                    <strong>LinkedIn</strong>
+                    <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">
+                        Find me on LinkedIn
+                    </a>
+                </li>
+            </ul>
+        </aside>
 
-                <label for="name">Full Name:</label><br>
-                <input type="text" id="name" name="name"
-                       placeholder="Enter your name" required>
-                <br><br>
+        <div id="contact-form-wrap" class="contact-form-card">
+            <h2>Send Me a Message</h2>
 
-                <label for="email">Email Address:</label><br>
-                <input type="email" id="email" name="email"
-                       placeholder="Enter your email" required>
-                <br><br>
+            <form id="contact-form" action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
 
-                <label for="subject">Subject:</label><br>
-                <input type="text" id="subject" name="subject"
-                       placeholder="Enter the subject" required>
-                <br><br>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="name">Full Name <span class="req">*</span></label>
+                            <input type="text" id="name" name="name"
+                                   placeholder="Enter your full name" required>
+                        </div>
 
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message"
-                          rows="6" cols="40"
-                          placeholder="Write your message here"
-                          required></textarea>
-                <br><br>
+                        <div class="form-field">
+                            <label for="email">Email Address <span class="req">*</span></label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="you@example.com" required>
+                        </div>
+                    </div>
 
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear Form</button>
-            </fieldset>
-        </form>
+                    <div class="form-field">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="+251 9XX XXX XXX">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message Details</legend>
+
+                    <div class="form-field">
+                        <label for="subject">Subject / Inquiry Type <span class="req">*</span></label>
+                        <select id="subject" name="subject" required>
+                            <option value="">-- Select a subject --</option>
+                            <option value="collaboration">Project Collaboration</option>
+                            <option value="internship">Internship or Opportunity</option>
+                            <option value="academic">Academic / Coursework Inquiry</option>
+                            <option value="feedback">Portfolio Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <span class="field-label">How did you find my portfolio?</span>
+                        <div class="radio-group">
+                            <label class="inline-option">
+                                <input type="radio" name="source" value="github"> GitHub
+                            </label>
+                            <label class="inline-option">
+                                <input type="radio" name="source" value="linkedin"> LinkedIn
+                            </label>
+                            <label class="inline-option">
+                                <input type="radio" name="source" value="university"> University / Class
+                            </label>
+                            <label class="inline-option">
+                                <input type="radio" name="source" value="other"> Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Message <span class="req">*</span></label>
+                        <textarea id="message" name="message"
+                                  rows="6"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+                    <label class="inline-option">
+                        <input type="checkbox" name="reply" value="yes" checked>
+                        I would like a reply to my message via email.
+                    </label>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                </div>
+            </form>
+        </div>
     </section>
 </main>
 
-<hr>
-
-<footer>
-    <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
-    <p>Thank you for visiting my portfolio!</p>
+<footer id="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:tesnimabdi16@gmail.com">Email Me</a>
+        </p>
+    </div>
 </footer>
 
 </body>

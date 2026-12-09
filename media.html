@@ -1,33 +1,48 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media and Interests | Tesnim Abdi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Media &amp; Interests</h1>
+<header id="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="Tesnim Abdi Home">
+            <span class="brand-mark">TA</span>
+            <span class="brand-text">Tesnim Abdi</span>
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="project.html">Projects &amp; Achievements</a> |
-        <a href="media.html">Media &amp; Interests</a> |
-        <a href="contactme.html">Contact Me</a>
-    </nav>
+        <nav class="site-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="Skills.html">Skills &amp; Education</a></li>
+                <li><a href="project.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html" aria-current="page">Media &amp; Interests</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<hr>
+<main id="main-content">
+    <section class="page-intro">
+        <span class="eyebrow">Beyond Code</span>
+        <h1>Media &amp; Interests</h1>
+        <p class="lead">
+            Topics that inspire my curiosity alongside audio recitations, visuals,
+            video collections, and favorite learning resources.
+        </p>
+    </section>
 
-<main>
-    <section>
+    <section id="interests" class="card-section">
+        <span class="eyebrow">Topics I Explore</span>
         <h2>My Interests</h2>
 
-        <ul>
+        <ul class="tag-list">
             <li>Web and full-stack development</li>
             <li>Artificial intelligence and machine learning</li>
             <li>Cybersecurity</li>
@@ -38,96 +53,146 @@
         </ul>
     </section>
 
-    <section>
+    <section id="audio-recitation" class="card-section">
+        <span class="eyebrow">Audio Collection</span>
         <h2>My Favorite Quran Recitation</h2>
-
         <p>
             Listening to Quran recitation is one of the ways I enjoy
             spending quiet time.
         </p>
 
-        <h3>Surah Al-Fatihah — Mishary Alafasy</h3>
-
-        <audio controls preload="none">
-            <source src="https://server8.mp3quran.net/afs/001.mp3"
-                    type="audio/mpeg">
-            Your browser does not support audio playback.
-        </audio>
-
-        <p>
-            If the audio does not play, the external audio server may be
-            unavailable. You can replace the source with another direct
-            MP3 link.
-        </p>
-    </section>
-    
-   <h2>My Favorite Images</h2>
-            <p>
-                I enjoy beautiful designs,nature,
-                and creative inspiration.
+        <div class="media-panel">
+            <h3>Surah Al-Fatihah &mdash; Mishary Alafasy</h3>
+            <audio controls preload="none">
+                <source src="https://server8.mp3quran.net/afs/001.mp3" type="audio/mpeg">
+                Your browser does not support audio playback.
+            </audio>
+            <p class="media-note">
+                If the audio does not play, the external audio server may be
+                unavailable. You can replace the source with another direct
+                MP3 link.
             </p>
-      <img src="images/pp.png"
-                     alt="cat pic"
-                     width="300">
+        </div>
+    </section>
 
+    <section id="visual-media" class="card-section">
+        <div class="section-header">
+            <span class="eyebrow">Visuals &amp; Video</span>
+            <h2>My Favorite Images &amp; Videos</h2>
+        </div>
 
-    <h2>My Favorite Videos</h2>
-            <p>
-                I enjoy videos that inspire me, teach me and help me to relax"</p>
-         <video width="300" controls>
-                <source src="images\1bb055c74eddd0779bfa7da0e9f64b44.mp4"  
-                        type="video/mp4" width="300">
-                Your browser does not support video playback.
-            </video>
+        <div class="media-grid">
+            <article class="media-card">
+                <h3>My Favorite Images</h3>
+                <p>I enjoy beautiful designs, nature, and creative inspiration.</p>
+                <figure>
+                    <img src="images/pp.png" alt="Cute kitten photograph">
+                    <figcaption>Creative &amp; lighthearted inspiration</figcaption>
+                </figure>
+            </article>
 
+            <article class="media-card">
+                <h3>My Favorite Videos</h3>
+                <p>I enjoy videos that inspire me, teach me, and help me relax.</p>
+                <figure>
+                    <video controls preload="metadata">
+                        <source src="images/1bb055c74eddd0779bfa7da0e9f64b44.mp4" type="video/mp4">
+                        Your browser does not support video playback.
+                    </video>
+                    <figcaption>Short clip from my personal collection</figcaption>
+                </figure>
+            </article>
+        </div>
+    </section>
 
+    <section id="learning-video" class="card-section">
+        <div class="two-col-section compact-grid">
+            <div class="video-embed">
+                <iframe
+                    src="https://www.youtube.com/embed/arj7oStGLkU"
+                    title="Inside the Mind of a Master Procrastinator - Tim Urban (TED)"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
 
-
-
-    <section>
-        <h2>Learning Resources</h2>
-
-        <ul>
-            <li>
-                <a href="https://developer.mozilla.org/" target="_blank">
-                    MDN Web Docs
+            <div class="embed-info">
+                <span class="eyebrow">Online Learning</span>
+                <h2>Learning Beyond the Classroom</h2>
+                <p>
+                    I use educational talks and developer tutorials to explore new perspectives,
+                    stay motivated, and build better study habits alongside university coursework.
+                </p>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    Explore YouTube
                 </a>
-                — HTML, CSS, and JavaScript documentation.
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="card-section">
+        <div class="section-header">
+            <span class="eyebrow">Study Toolkit</span>
+            <h2>Learning Resources</h2>
+        </div>
+
+        <ul class="resource-grid">
+            <li class="resource-card">
+                <h3>
+                    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+                        MDN Web Docs
+                    </a>
+                </h3>
+                <p>HTML, CSS, and JavaScript documentation and reference guides.</p>
             </li>
 
-            <li>
-                <a href="https://www.w3schools.com/" target="_blank">
-                    W3Schools
-                </a>
-                — Web development tutorials and examples.
+            <li class="resource-card">
+                <h3>
+                    <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">
+                        W3Schools
+                    </a>
+                </h3>
+                <p>Web development tutorials, interactive try-it editors, and examples.</p>
             </li>
 
-            <li>
-                <a href="https://github.com/" target="_blank">
-                    GitHub
-                </a>
-                — Code hosting and collaboration.
+            <li class="resource-card">
+                <h3>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                        GitHub
+                    </a>
+                </h3>
+                <p>Code hosting, version control, and team collaboration.</p>
             </li>
 
-            <li>
-                <a href="https://www.freecodecamp.org/" target="_blank">
-                    freeCodeCamp
-                </a>
-                — Programming lessons and exercises.
+            <li class="resource-card">
+                <h3>
+                    <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                        freeCodeCamp
+                    </a>
+                </h3>
+                <p>Hands-on programming lessons and practical coding exercises.</p>
             </li>
         </ul>
     </section>
 
-    <section>
-      <h1>My Favorite Quote</h1> 
-      <blockquote>"The beautiful thing about learning is that nobody can take it away from you."</blockquote>
+    <section id="quote" class="card-section dark-banner">
+        <span class="eyebrow">Inspiration</span>
+        <h2>My Favorite Quote</h2>
+        <blockquote class="featured-quote">
+            <p>"The beautiful thing about learning is that nobody can take it away from you."</p>
+            <cite>&mdash; B.B. King</cite>
+        </blockquote>
     </section>
 </main>
 
-<hr>
-
-<footer>
-    <p>&copy; 2026 Tesnim Abdi.</p>
+<footer id="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contactme.html">Get in touch</a>
+        </p>
+    </div>
 </footer>
 
 </body>

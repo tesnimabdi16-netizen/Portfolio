@@ -1,0 +1,30 @@
+TESNIM ABDI — PORTFOLIO & PROJECTS SUMMARY (2026)
+=================================================
+Software Engineering Student (Third Year)
+Addis Ababa Science and Technology University (AASTU)
+Email: tesnimabdi16@gmail.com
+GitHub: https://github.com/tesnimabdi16-netzen
+
+FEATURED PROJECTS
+-----------------
+1. AidChain — Humanitarian Donation Transparency
+   - Award: Second Place, GDG Hackathon
+   - Focus: Social impact and transparent donation tracking
+
+2. Food Wastage Management System
+   - Technologies: C++
+   - Focus: Structured food resource tracking and waste reduction
+
+3. Logistics and Delivery Tracking Management System
+   - Technologies: MySQL, SQL, ER Diagrams
+   - Scope: 10 normalized relational tables; coordinated a 6-member team
+
+4. Movie Discovery Website
+   - Technologies: HTML, CSS, JavaScript
+   - Features: Search by title, genre, rating, release date, and watchlist
+
+TECHNICAL SKILLS
+----------------
+- Languages: C++, Python, JavaScript, Java, SQL
+- Web: HTML5, CSS3, JavaScript, React, Node.js & Express
+- Tools: MySQL, Git & GitHub, VS Code, Figma, Lucidchart

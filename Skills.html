@@ -1,94 +1,275 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills and Education | Tesnim Abdi</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Skills &amp; Education</h1>
+<header id="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="Tesnim Abdi Home">
+            <span class="brand-mark">TA</span>
+            <span class="brand-text">Tesnim Abdi</span>
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="project.html">Projects &amp; Achievements</a> |
-        <a href="media.html">Media &amp; Interests</a> |
-        <a href="contactme.html">Contact Me</a>
-    </nav>
+        <nav class="site-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="Skills.html" aria-current="page">Skills &amp; Education</a></li>
+                <li><a href="project.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html">Media &amp; Interests</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<hr>
-
-<main>
-    <section>
-        <h2>Education</h2>
-
-        <h3>Addis Ababa Science and Technology University (AASTU)</h3>
-        <p><strong>Field:</strong> Software Engineering</p>
-        <p><strong>Academic Level:</strong> Third Year</p>
-
-        <p>
-            I am developing a strong foundation in programming,
-            databases, data structures, computer systems, and software
-            development.
+<main id="main-content">
+    <section class="page-intro">
+        <span class="eyebrow">Academic &amp; Technical Profile</span>
+        <h1>Skills &amp; Education</h1>
+        <p class="lead">
+            A structured overview of my academic background, technical capabilities,
+            learning progress, and key software engineering concepts.
         </p>
     </section>
 
-    <section>
-        <h2>Technical Skills</h2>
+    <section id="education" class="card-section">
+        <span class="eyebrow">Academic Background</span>
+        <h2>Education</h2>
 
-        <h3>Programming Languages</h3>
-        <ul>
-            <li>C++ — Intermediate</li>
-            <li>Python — Intermediate</li>
-            <li>JavaScript — Learning and developing my skills</li>
-            <li>Java — Academic practice</li>
-            <li>SQL — Database queries and management</li>
-        </ul>
+        <div class="edu-highlight">
+            <h3>Addis Ababa Science and Technology University (AASTU)</h3>
+            <p><strong>Field:</strong> Software Engineering &middot; <strong>Academic Level:</strong> Third Year</p>
+            <p>
+                I am developing a strong foundation in programming,
+                databases, data structures, computer systems, and software
+                development.
+            </p>
+        </div>
 
-        <h3>Web Development</h3>
-        <ul>
-            <li>HTML — Web page structure</li>
-            <li>CSS — Styling and layout</li>
-            <li>JavaScript — Client-side programming</li>
-            <li>React — Learning and project practice</li>
-            <li>Node.js and Express — Exploring backend development</li>
-        </ul>
-
-        <h3>Databases and Tools</h3>
-        <ul>
-            <li>MySQL</li>
-            <li>Git and GitHub</li>
-            <li>Visual Studio Code</li>
-            <li>Figma — UI/UX design practice</li>
-            <li>Lucidchart — System and database diagrams</li>
-        </ul>
-
-        <h3>Areas I Am Exploring</h3>
-        <ul>
-            <li>Artificial Intelligence and Machine Learning</li>
-            <li>Cybersecurity</li>
-            <li>Full-Stack Web Development</li>
-            <li>Data Structures and Algorithms</li>
-        </ul>
+        <div class="table-wrap">
+            <table id="education-table">
+                <caption>Summary of my educational background and key areas of study.</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Period</th>
+                        <th scope="col">Institution</th>
+                        <th scope="col">Qualification / Program</th>
+                        <th scope="col">Focus Areas</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023 &ndash; Present</td>
+                        <td>Addis Ababa Science and Technology University (AASTU)</td>
+                        <td>B.Sc. in Software Engineering (Third Year)</td>
+                        <td>Programming, Databases, Web Development, Data Structures</td>
+                    </tr>
+                    <tr>
+                        <td>2019 &ndash; 2022</td>
+                        <td>Secondary Education</td>
+                        <td>High School Diploma (Natural Sciences)</td>
+                        <td>Mathematics, Physics, Analytical Problem-Solving</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
     </section>
 
-    <section>
-        <h2>Professional Skills</h2>
-        <ul>
-            <li>Teamwork and collaboration</li>
-            <li>Problem-solving</li>
-            <li>Research and continuous learning</li>
-            <li>Project coordination and organization</li>
-            <li>Communication and time management</li>
-        </ul>
+    <section id="skills-overview" class="card-section">
+        <span class="eyebrow">Proficiency Matrix</span>
+        <h2>Technical Skills &amp; Learning Progress</h2>
+        <p>
+            This table summarizes my current skill levels, practical context, and ongoing learning progress.
+        </p>
+
+        <div class="table-wrap">
+            <table id="skills-table">
+                <caption>Current technical proficiency and active learning progress indicators.</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Skill / Technology</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Level</th>
+                        <th scope="col">Learning Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>HTML5 &amp; CSS3</strong></td>
+                        <td>Web Development</td>
+                        <td><span class="level-badge level-intermediate">Intermediate</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="85">85%</progress>
+                                <span class="progress-value">85%</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>C++</strong></td>
+                        <td>Programming</td>
+                        <td><span class="level-badge level-intermediate">Intermediate</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="78">78%</progress>
+                                <span class="progress-value">78%</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Python</strong></td>
+                        <td>Programming</td>
+                        <td><span class="level-badge level-intermediate">Intermediate</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="75">75%</progress>
+                                <span class="progress-value">75%</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>SQL &amp; MySQL</strong></td>
+                        <td>Databases</td>
+                        <td><span class="level-badge level-intermediate">Intermediate</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="80">80%</progress>
+                                <span class="progress-value">80%</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>JavaScript &amp; React</strong></td>
+                        <td>Web Development</td>
+                        <td><span class="level-badge level-learning">Developing</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="65">65%</progress>
+                                <span class="progress-value">65%</span>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Java</strong></td>
+                        <td>Programming</td>
+                        <td><span class="level-badge level-learning">Academic</span></td>
+                        <td>
+                            <div class="progress-cell">
+                                <progress max="100" value="60">60%</progress>
+                                <span class="progress-value">60%</span>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
     </section>
 
-    <section>
+    <section id="technical-skills" class="card-section">
+        <span class="eyebrow">Detailed Breakdown</span>
+        <h2>Technical &amp; Professional Skills</h2>
+
+        <div class="grid-2">
+            <div class="skill-group">
+                <h3>Programming Languages</h3>
+                <ul class="styled-list">
+                    <li>C++ &mdash; Intermediate</li>
+                    <li>Python &mdash; Intermediate</li>
+                    <li>JavaScript &mdash; Learning and developing my skills</li>
+                    <li>Java &mdash; Academic practice</li>
+                    <li>SQL &mdash; Database queries and management</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Web Development</h3>
+                <ul class="styled-list">
+                    <li>HTML &mdash; Web page structure</li>
+                    <li>CSS &mdash; Styling and layout</li>
+                    <li>JavaScript &mdash; Client-side programming</li>
+                    <li>React &mdash; Learning and project practice</li>
+                    <li>Node.js and Express &mdash; Exploring backend development</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Databases and Tools</h3>
+                <ul class="styled-list">
+                    <li>MySQL</li>
+                    <li>Git and GitHub</li>
+                    <li>Visual Studio Code</li>
+                    <li>Figma &mdash; UI/UX design practice</li>
+                    <li>Lucidchart &mdash; System and database diagrams</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Areas I Am Exploring &amp; Professional Skills</h3>
+                <ul class="styled-list">
+                    <li>Artificial Intelligence and Machine Learning</li>
+                    <li>Cybersecurity &amp; Full-Stack Web Development</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Teamwork, problem-solving, and project coordination</li>
+                    <li>Research, communication, and time management</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="definitions" class="card-section">
+        <span class="eyebrow">Core Concepts</span>
+        <h2>Definitions &amp; Concepts I Am Exploring</h2>
+        <p>Key areas in software engineering explained in my own words.</p>
+
+        <dl class="definition-list">
+            <div class="definition-item">
+                <dt>Full-Stack Web Development</dt>
+                <dd>Building complete web applications from semantic HTML/CSS and interactive client-side interfaces to server-side APIs and relational databases.</dd>
+            </div>
+            <div class="definition-item">
+                <dt>Relational Database Design</dt>
+                <dd>Structuring connected tables with primary keys, foreign keys, and ER diagrams so data remains consistent, normalized, and fast to query.</dd>
+            </div>
+            <div class="definition-item">
+                <dt>Artificial Intelligence &amp; Machine Learning</dt>
+                <dd>Designing systems that learn patterns from data to support smarter decision-making, predictions, and automation.</dd>
+            </div>
+            <div class="definition-item">
+                <dt>Cybersecurity</dt>
+                <dd>Protecting software systems, networks, and user data from unauthorized access, vulnerabilities, and misuse.</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section id="learning-plan" class="card-section">
+        <span class="eyebrow">Expandable Roadmap</span>
+        <h2>Planning What Comes Next</h2>
+        <p>Select each question below to expand my current learning roadmap.</p>
+
+        <div class="accordion-group">
+            <details open>
+                <summary>What am I focusing on right now?</summary>
+                <p>Mastering responsive CSS layouts (Flexbox, Grid, media queries), semantic HTML5, and building cleaner user interfaces alongside third-year software engineering coursework at AASTU.</p>
+            </details>
+            <details>
+                <summary>What do I want to build and learn next?</summary>
+                <p>Full-stack JavaScript applications using React, Node.js, Express, and MySQL, plus practical projects exploring AI/ML integration and secure coding practices.</p>
+            </details>
+            <details>
+                <summary>How do I continue improving my skills?</summary>
+                <p>Through consistent coding practice, hackathons like GDG, team leadership on database and web projects, and reading official documentation on MDN and W3Schools.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="philosophy" class="card-section dark-banner">
+        <span class="eyebrow">Mindset</span>
         <h2>Learning Philosophy</h2>
         <p>
             I believe that consistent practice, teamwork, and building
@@ -99,10 +280,15 @@
     </section>
 </main>
 
-<hr>
-
-<footer>
-    <p>&copy; 2026 Tesnim Abdi.</p>
+<footer id="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contactme.html">Get in touch</a>
+        </p>
+    </div>
 </footer>
 
 </body>

@@ -1,75 +1,148 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tesnim Abdi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>HEY! I am TESNIM ABDI</h1>
-    <p>Software Engineering Student | Aspiring Software Developer</p>
+<header id="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="Tesnim Abdi Home">
+            <span class="brand-mark">TA</span>
+            <span class="brand-text">Tesnim Abdi</span>
+        </a>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="project.html">Projects &amp; Achievements</a> |
-        <a href="media.html">Media &amp; Interests</a> |
-        <a href="contactme.html">Contact Me</a>
-    </nav>
+        <nav class="site-nav" aria-label="Primary Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="Skills.html">Skills &amp; Education</a></li>
+                <li><a href="project.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html">Media &amp; Interests</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<hr>
+<main id="main-content">
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <span class="eyebrow">Software Engineering Student &middot; AASTU</span>
+            <h1>Hey! I am <span class="accent-text">Tesnim Abdi</span></h1>
+            <p class="hero-subtitle">Software Engineering Student | Aspiring Software Developer</p>
 
-<main>
-    <section>
-        <h2>Welcome to My Portfolio</h2>
+            <p>
+                Hello! I am Tesnim Abdi, a Software Engineering student
+                at Addis Ababa Science and Technology University (AASTU).
+            </p>
 
-        <img src="images\Screenshot 2026-07-07 195305.png"
-             alt="Portrait of Tesnim Abdi"
-             width="200">
+            <p>
+                I enjoy solving problems, learning new technologies,
+                developing software, and working with others to create
+                meaningful solutions. My interests include web development,
+                artificial intelligence, machine learning, and cybersecurity.
+            </p>
 
-        <p>
-            Hello! I am Tesnim Abdi, a Software Engineering student
-            at Addis Ababa Science and Technology University (AASTU).
-        </p>
+            <p>
+                Welcome to my personal portfolio, where you can explore
+                my background, skills, projects, achievements, and interests.
+            </p>
 
-        <p>
-            I enjoy solving problems, learning new technologies,
-            developing software, and working with others to create
-            meaningful solutions.
-        </p>
+            <div class="hero-actions">
+                <a href="about.html" class="btn btn-primary">Discover My Story</a>
+                <a href="project.html" class="btn btn-secondary">Explore My Projects</a>
+            </div>
+        </div>
 
-        <p>
-            My interests include web development, artificial intelligence,
-            machine learning, and cybersecurity.
-        </p>
-
-        <p>
-            Welcome to my personal portfolio, where you can explore
-            my background, skills, projects, achievements, and interests.
-        </p>
+        <figure class="hero-media">
+            <img src="images/Screenshot 2026-07-07 195305.png"
+                 alt="Portrait of Tesnim Abdi"
+                 class="profile-photo">
+            <figcaption>Tesnim Abdi &mdash; Building thoughtful software at AASTU</figcaption>
+        </figure>
     </section>
 
-    <section>
-        <h2>Explore My Portfolio</h2>
-        <ul>
-            <li><a href="about.html">Learn more about me</a></li>
-            <li><a href="Skills.html">Explore my skills and education</a></li>
-            <li><a href="project.html">View my projects and achievements</a></li>
-            <li><a href="media.html">Discover my interests</a></li>
-            <li><a href="contactme.html">Get in touch with me</a></li>
+    <section id="goals" class="card-section dark-banner">
+        <div class="section-header">
+            <span class="eyebrow">Direction &amp; Focus</span>
+            <h2>What I'm Working Toward</h2>
+            <p>My goals center on continuous learning, real-world engineering practice, and impactful collaboration.</p>
+        </div>
+
+        <ol class="numbered-grid">
+            <li class="step-card">
+                <span class="step-num">01</span>
+                <h3>Developing Valuable Skills</h3>
+                <p>Strengthening foundations in C++, Python, SQL, and modern full-stack web development.</p>
+            </li>
+            <li class="step-card">
+                <span class="step-num">02</span>
+                <h3>Building Useful Projects</h3>
+                <p>Turning ideas into practical software—from database systems to hackathon solutions.</p>
+            </li>
+            <li class="step-card">
+                <span class="step-num">03</span>
+                <h3>Growing as an Engineer</h3>
+                <p>Collaborating with peers, exploring AI and cybersecurity, and solving real-world problems.</p>
+            </li>
+        </ol>
+    </section>
+
+    <section id="explore" class="card-section">
+        <div class="section-header">
+            <span class="eyebrow">Site Directory</span>
+            <h2>Explore My Portfolio</h2>
+            <p>Navigate through each section to learn more about my journey, technical growth, and work.</p>
+        </div>
+
+        <ul class="explore-grid">
+            <li>
+                <a href="about.html" class="explore-card">
+                    <h3>About Me</h3>
+                    <p>My story, educational journey, personal values, and vision.</p>
+                </a>
+            </li>
+            <li>
+                <a href="Skills.html" class="explore-card">
+                    <h3>Skills &amp; Education</h3>
+                    <p>Academic table, technical proficiency bars, and learning plan.</p>
+                </a>
+            </li>
+            <li>
+                <a href="project.html" class="explore-card">
+                    <h3>Projects &amp; Achievements</h3>
+                    <p>AidChain, database engineering, C++ tools, and web apps.</p>
+                </a>
+            </li>
+            <li>
+                <a href="media.html" class="explore-card">
+                    <h3>Media &amp; Interests</h3>
+                    <p>Audio recitations, photography, videos, quotes, and resources.</p>
+                </a>
+            </li>
+            <li>
+                <a href="contactme.html" class="explore-card">
+                    <h3>Contact Me</h3>
+                    <p>Reach out for collaboration, mentorship, or opportunities.</p>
+                </a>
+            </li>
         </ul>
     </section>
 </main>
 
-<hr>
-
-<footer>
-    <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+<footer id="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Tesnim Abdi. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="https://github.com/tesnimabdi16-netzen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/tesnim-abdi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="contactme.html">Get in touch</a>
+        </p>
+    </div>
 </footer>
 
 </body>
